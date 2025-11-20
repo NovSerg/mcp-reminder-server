@@ -1,0 +1,44 @@
+{
+  "name": "mcp-reminder-server",
+  "version": "1.0.0",
+  "description": "MCP server for scheduled reminders with weather integration",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-reminder-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "dev:watch": "nodemon --watch src --ext ts --exec \"npm run dev\""
+  },
+  "keywords": [
+    "mcp",
+    "reminder",
+    "scheduler",
+    "weather"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/node": "^22.10.2",
+    "@types/node-cron": "^3.0.11",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.11",
+    "typescript": "^5.7.2"
+  }
+}
